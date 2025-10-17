@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$" dumb="true">
+      <sourceFolder url="file://$MODULE_DIR$/src/test/resources" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/resurces" type="java-resource" />
+      <sourceFolder url="file://$MODULE_DIR$/src/test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/java/GestioneInput" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/java/GestioneUtenti" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/java/Menu" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/java/Utente" isTestSource="false" />
+    </content>
+  </component>
+</module>
